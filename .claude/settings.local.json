@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:dbushell.com)",
+      "WebFetch(domain:menubarx.app)",
+      "Bash(open \"http://localhost:8000\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

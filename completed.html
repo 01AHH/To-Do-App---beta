@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completed Tasks - Daily Todo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1a1a1a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Daily Todo">
+</head>
+<body>
+    <div class="app-container">
+        <div class="nav-header">
+            <a href="index.html" class="nav-button">← Back to Todo</a>
+        </div>
+        <div class="todo-card">
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-icon">✅</div>
+                    <h2>Completed Tasks</h2>
+                    <div class="section-count" id="completed-count">0 tasks</div>
+                </div>
+                <ul class="todo-list" id="completed-list">
+                </ul>
+                <div class="empty-state" id="empty-state" style="display: none;">
+                    <p>No completed tasks yet. Complete some tasks to see them here!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="completed.js"></script>
+</body>
+</html>

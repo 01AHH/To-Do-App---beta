@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Todo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1a1a1a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Daily Todo">
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js');
+            });
+        }
+    </script>
+</head>
+<body>
+    <div class="app-container">
+        <div class="nav-header">
+            <h1 class="app-title">Today's schedule</h1>
+            <a href="completed.html" class="nav-button">📋 Completed</a>
+        </div>
+        <div class="todo-card">
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-icon">📅</div>
+                    <h2>Today</h2>
+                    <div class="section-time" id="today-time">0 hours</div>
+                </div>
+                <ul class="todo-list" id="today-list">
+                </ul>
+                <div class="add-item" onclick="addNewItem('today')">
+                    <span class="add-icon">+</span>
+                    <span>Add new item</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-header">
+                    <div class="section-icon">🔥</div>
+                    <h2>Backburner</h2>
+                    <div class="section-time" id="backburner-time">0 hours</div>
+                </div>
+                <ul class="todo-list" id="backburner-list">
+                </ul>
+                <div class="add-item" onclick="addNewItem('backburner')">
+                    <span class="add-icon">+</span>
+                    <span>Add new item</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

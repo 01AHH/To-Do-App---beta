@@ -1,0 +1,29 @@
+{
+  "name": "daily-todo-menubar",
+  "version": "1.0.0",
+  "description": "Daily Todo List Menu Bar App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^27.0.0"
+  },
+  "build": {
+    "appId": "com.dailytodo.menubar",
+    "productName": "Daily Todo",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!node_modules",
+      "!dist"
+    ],
+    "mac": {
+      "icon": "icon.icns",
+      "category": "public.app-category.productivity"
+    }
+  }
+}
